@@ -1,0 +1,1122 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.142
+ },
+ {
+  "word": "two",
+  "start": 0.182,
+  "end": 0.37
+ },
+ {
+  "word": "thousand,",
+  "start": 0.41,
+  "end": 0.882
+ },
+ {
+  "word": "a",
+  "start": 0.922,
+  "end": 1.016
+ },
+ {
+  "word": "ski",
+  "start": 1.056,
+  "end": 1.245
+ },
+ {
+  "word": "train",
+  "start": 1.285,
+  "end": 1.568
+ },
+ {
+  "word": "entered",
+  "start": 1.608,
+  "end": 1.985
+ },
+ {
+  "word": "an",
+  "start": 2.025,
+  "end": 2.167
+ },
+ {
+  "word": "Austrian",
+  "start": 2.207,
+  "end": 2.631
+ },
+ {
+  "word": "tunnel,",
+  "start": 2.671,
+  "end": 3.049
+ },
+ {
+  "word": "and",
+  "start": 3.089,
+  "end": 3.277
+ },
+ {
+  "word": "only",
+  "start": 3.317,
+  "end": 3.553
+ },
+ {
+  "word": "twelve",
+  "start": 3.593,
+  "end": 3.923
+ },
+ {
+  "word": "aboard",
+  "start": 3.963,
+  "end": 4.294
+ },
+ {
+  "word": "escaped",
+  "start": 4.334,
+  "end": 4.711
+ },
+ {
+  "word": "alive.",
+  "start": 4.751,
+  "end": 5.081
+ },
+ {
+  "word": "On",
+  "start": 5.081,
+  "end": 5.213
+ },
+ {
+  "word": "the",
+  "start": 5.253,
+  "end": 5.428
+ },
+ {
+  "word": "eleventh",
+  "start": 5.468,
+  "end": 5.863
+ },
+ {
+  "word": "of",
+  "start": 5.903,
+  "end": 6.034
+ },
+ {
+  "word": "November,",
+  "start": 6.074,
+  "end": 6.513
+ },
+ {
+  "word": "one",
+  "start": 6.553,
+  "end": 6.728
+ },
+ {
+  "word": "hundred",
+  "start": 6.768,
+  "end": 7.119
+ },
+ {
+  "word": "and",
+  "start": 7.159,
+  "end": 7.335
+ },
+ {
+  "word": "sixty-one",
+  "start": 7.375,
+  "end": 7.813
+ },
+ {
+  "word": "passengers",
+  "start": 7.853,
+  "end": 8.336
+ },
+ {
+  "word": "and",
+  "start": 8.376,
+  "end": 8.551
+ },
+ {
+  "word": "a",
+  "start": 8.591,
+  "end": 8.679
+ },
+ {
+  "word": "conductor",
+  "start": 8.719,
+  "end": 9.157
+ },
+ {
+  "word": "rode",
+  "start": 9.197,
+  "end": 9.417
+ },
+ {
+  "word": "Kaprun's",
+  "start": 9.457,
+  "end": 9.851
+ },
+ {
+  "word": "glacier",
+  "start": 9.891,
+  "end": 10.242
+ },
+ {
+  "word": "funicular",
+  "start": 10.282,
+  "end": 10.721
+ },
+ {
+  "word": "toward",
+  "start": 10.761,
+  "end": 11.068
+ },
+ {
+  "word": "the",
+  "start": 11.108,
+  "end": 11.283
+ },
+ {
+  "word": "Kitzsteinhorn.",
+  "start": 11.323,
+  "end": 11.981
+ },
+ {
+  "word": "The",
+  "start": 11.981,
+  "end": 12.148
+ },
+ {
+  "word": "line",
+  "start": 12.188,
+  "end": 12.397
+ },
+ {
+  "word": "ran",
+  "start": 12.437,
+  "end": 12.603
+ },
+ {
+  "word": "almost",
+  "start": 12.643,
+  "end": 12.935
+ },
+ {
+  "word": "four",
+  "start": 12.975,
+  "end": 13.184
+ },
+ {
+  "word": "kilometres,",
+  "start": 13.224,
+  "end": 13.725
+ },
+ {
+  "word": "over",
+  "start": 13.765,
+  "end": 13.973
+ },
+ {
+  "word": "three",
+  "start": 14.013,
+  "end": 14.264
+ },
+ {
+  "word": "inside",
+  "start": 14.304,
+  "end": 14.596
+ },
+ {
+  "word": "a",
+  "start": 14.636,
+  "end": 14.719
+ },
+ {
+  "word": "steep",
+  "start": 14.759,
+  "end": 15.009
+ },
+ {
+  "word": "tunnel.",
+  "start": 15.049,
+  "end": 15.383
+ },
+ {
+  "word": "Eight",
+  "start": 15.383,
+  "end": 15.614
+ },
+ {
+  "word": "minutes",
+  "start": 15.654,
+  "end": 15.961
+ },
+ {
+  "word": "after",
+  "start": 16.001,
+  "end": 16.231
+ },
+ {
+  "word": "leaving,",
+  "start": 16.271,
+  "end": 16.617
+ },
+ {
+  "word": "six",
+  "start": 16.657,
+  "end": 16.811
+ },
+ {
+  "word": "hundred",
+  "start": 16.851,
+  "end": 17.158
+ },
+ {
+  "word": "metres",
+  "start": 17.198,
+  "end": 17.467
+ },
+ {
+  "word": "into",
+  "start": 17.507,
+  "end": 17.699
+ },
+ {
+  "word": "it,",
+  "start": 17.739,
+  "end": 17.893
+ },
+ {
+  "word": "the",
+  "start": 17.933,
+  "end": 18.087
+ },
+ {
+  "word": "train",
+  "start": 18.127,
+  "end": 18.357
+ },
+ {
+  "word": "stopped,",
+  "start": 18.397,
+  "end": 18.743
+ },
+ {
+  "word": "smoke",
+  "start": 18.783,
+  "end": 19.013
+ },
+ {
+  "word": "rising",
+  "start": 19.053,
+  "end": 19.322
+ },
+ {
+  "word": "from",
+  "start": 19.362,
+  "end": 19.554
+ },
+ {
+  "word": "the",
+  "start": 19.594,
+  "end": 19.748
+ },
+ {
+  "word": "rear",
+  "start": 19.788,
+  "end": 19.98
+ },
+ {
+  "word": "cab.",
+  "start": 20.02,
+  "end": 20.212
+ },
+ {
+  "word": "Investigators",
+  "start": 20.212,
+  "end": 20.849
+ },
+ {
+  "word": "found",
+  "start": 20.889,
+  "end": 21.162
+ },
+ {
+  "word": "leaking",
+  "start": 21.202,
+  "end": 21.567
+ },
+ {
+  "word": "hydraulic",
+  "start": 21.607,
+  "end": 22.062
+ },
+ {
+  "word": "oil,",
+  "start": 22.102,
+  "end": 22.329
+ },
+ {
+  "word": "sprayed",
+  "start": 22.369,
+  "end": 22.733
+ },
+ {
+  "word": "as",
+  "start": 22.773,
+  "end": 22.91
+ },
+ {
+  "word": "mist,",
+  "start": 22.95,
+  "end": 23.223
+ },
+ {
+  "word": "drawn",
+  "start": 23.263,
+  "end": 23.536
+ },
+ {
+  "word": "into",
+  "start": 23.576,
+  "end": 23.803
+ },
+ {
+  "word": "a",
+  "start": 23.843,
+  "end": 23.934
+ },
+ {
+  "word": "faulty",
+  "start": 23.974,
+  "end": 24.293
+ },
+ {
+  "word": "fan",
+  "start": 24.333,
+  "end": 24.515
+ },
+ {
+  "word": "heater",
+  "start": 24.555,
+  "end": 24.874
+ },
+ {
+  "word": "and",
+  "start": 24.914,
+  "end": 25.096
+ },
+ {
+  "word": "ignited.",
+  "start": 25.136,
+  "end": 25.545
+ },
+ {
+  "word": "That",
+  "start": 25.545,
+  "end": 25.733
+ },
+ {
+  "word": "heater",
+  "start": 25.773,
+  "end": 26.036
+ },
+ {
+  "word": "was",
+  "start": 26.076,
+  "end": 26.226
+ },
+ {
+  "word": "made",
+  "start": 26.266,
+  "end": 26.454
+ },
+ {
+  "word": "for",
+  "start": 26.494,
+  "end": 26.644
+ },
+ {
+  "word": "a",
+  "start": 26.684,
+  "end": 26.759
+ },
+ {
+  "word": "home,",
+  "start": 26.799,
+  "end": 27.024
+ },
+ {
+  "word": "not",
+  "start": 27.064,
+  "end": 27.214
+ },
+ {
+  "word": "a",
+  "start": 27.254,
+  "end": 27.329
+ },
+ {
+  "word": "moving",
+  "start": 27.369,
+  "end": 27.632
+ },
+ {
+  "word": "vehicle,",
+  "start": 27.672,
+  "end": 28.01
+ },
+ {
+  "word": "and",
+  "start": 28.05,
+  "end": 28.2
+ },
+ {
+  "word": "had",
+  "start": 28.24,
+  "end": 28.391
+ },
+ {
+  "word": "been",
+  "start": 28.431,
+  "end": 28.618
+ },
+ {
+  "word": "altered",
+  "start": 28.658,
+  "end": 28.959
+ },
+ {
+  "word": "to",
+  "start": 28.999,
+  "end": 29.111
+ },
+ {
+  "word": "fit.",
+  "start": 29.151,
+  "end": 29.339
+ },
+ {
+  "word": "Lost",
+  "start": 29.339,
+  "end": 29.565
+ },
+ {
+  "word": "pressure",
+  "start": 29.605,
+  "end": 30.012
+ },
+ {
+  "word": "applied",
+  "start": 30.052,
+  "end": 30.414
+ },
+ {
+  "word": "the",
+  "start": 30.454,
+  "end": 30.635
+ },
+ {
+  "word": "brakes",
+  "start": 30.675,
+  "end": 30.992
+ },
+ {
+  "word": "and",
+  "start": 31.032,
+  "end": 31.213
+ },
+ {
+  "word": "disabled",
+  "start": 31.253,
+  "end": 31.66
+ },
+ {
+  "word": "the",
+  "start": 31.7,
+  "end": 31.881
+ },
+ {
+  "word": "doors.",
+  "start": 31.921,
+  "end": 32.237
+ },
+ {
+  "word": "Fire",
+  "start": 32.237,
+  "end": 32.566
+ },
+ {
+  "word": "cut",
+  "start": 32.606,
+  "end": 32.87
+ },
+ {
+  "word": "power",
+  "start": 32.91,
+  "end": 33.304
+ },
+ {
+  "word": "and",
+  "start": 33.344,
+  "end": 33.608
+ },
+ {
+  "word": "contact.",
+  "start": 33.648,
+  "end": 34.24
+ },
+ {
+  "word": "Luckily,",
+  "start": 34.24,
+  "end": 34.568
+ },
+ {
+  "word": "twelve",
+  "start": 34.608,
+  "end": 34.863
+ },
+ {
+  "word": "people",
+  "start": 34.903,
+  "end": 35.158
+ },
+ {
+  "word": "broke",
+  "start": 35.198,
+  "end": 35.417
+ },
+ {
+  "word": "a",
+  "start": 35.457,
+  "end": 35.53
+ },
+ {
+  "word": "rear",
+  "start": 35.57,
+  "end": 35.752
+ },
+ {
+  "word": "window",
+  "start": 35.792,
+  "end": 36.047
+ },
+ {
+  "word": "and",
+  "start": 36.087,
+  "end": 36.233
+ },
+ {
+  "word": "followed",
+  "start": 36.273,
+  "end": 36.601
+ },
+ {
+  "word": "a",
+  "start": 36.641,
+  "end": 36.714
+ },
+ {
+  "word": "volunteer",
+  "start": 36.754,
+  "end": 37.118
+ },
+ {
+  "word": "firefighter",
+  "start": 37.158,
+  "end": 37.595
+ },
+ {
+  "word": "down,",
+  "start": 37.635,
+  "end": 37.854
+ },
+ {
+  "word": "below",
+  "start": 37.894,
+  "end": 38.113
+ },
+ {
+  "word": "the",
+  "start": 38.153,
+  "end": 38.298
+ },
+ {
+  "word": "smoke.",
+  "start": 38.338,
+  "end": 38.593
+ },
+ {
+  "word": "Unluckily,",
+  "start": 38.593,
+  "end": 39.043
+ },
+ {
+  "word": "many",
+  "start": 39.083,
+  "end": 39.288
+ },
+ {
+  "word": "others",
+  "start": 39.328,
+  "end": 39.614
+ },
+ {
+  "word": "fled",
+  "start": 39.654,
+  "end": 39.858
+ },
+ {
+  "word": "upward,",
+  "start": 39.898,
+  "end": 40.226
+ },
+ {
+  "word": "where",
+  "start": 40.266,
+  "end": 40.511
+ },
+ {
+  "word": "instinct",
+  "start": 40.551,
+  "end": 40.919
+ },
+ {
+  "word": "pointed,",
+  "start": 40.959,
+  "end": 41.327
+ },
+ {
+  "word": "but",
+  "start": 41.367,
+  "end": 41.531
+ },
+ {
+  "word": "heat",
+  "start": 41.571,
+  "end": 41.775
+ },
+ {
+  "word": "and",
+  "start": 41.815,
+  "end": 41.979
+ },
+ {
+  "word": "smoke",
+  "start": 42.019,
+  "end": 42.264
+ },
+ {
+  "word": "rushed",
+  "start": 42.304,
+  "end": 42.59
+ },
+ {
+  "word": "that",
+  "start": 42.63,
+  "end": 42.835
+ },
+ {
+  "word": "way",
+  "start": 42.875,
+  "end": 43.038
+ },
+ {
+  "word": "too.",
+  "start": 43.078,
+  "end": 43.283
+ },
+ {
+  "word": "Think",
+  "start": 43.283,
+  "end": 43.572
+ },
+ {
+  "word": "of",
+  "start": 43.612,
+  "end": 43.757
+ },
+ {
+  "word": "the",
+  "start": 43.797,
+  "end": 43.99
+ },
+ {
+  "word": "steep",
+  "start": 44.03,
+  "end": 44.319
+ },
+ {
+  "word": "tunnel",
+  "start": 44.359,
+  "end": 44.697
+ },
+ {
+  "word": "as",
+  "start": 44.737,
+  "end": 44.882
+ },
+ {
+  "word": "a",
+  "start": 44.922,
+  "end": 45.018
+ },
+ {
+  "word": "stove",
+  "start": 45.058,
+  "end": 45.348
+ },
+ {
+  "word": "flue:",
+  "start": 45.388,
+  "end": 45.677
+ },
+ {
+  "word": "hot",
+  "start": 45.717,
+  "end": 45.91
+ },
+ {
+  "word": "air",
+  "start": 45.95,
+  "end": 46.143
+ },
+ {
+  "word": "rose,",
+  "start": 46.183,
+  "end": 46.472
+ },
+ {
+  "word": "drawing",
+  "start": 46.512,
+  "end": 46.898
+ },
+ {
+  "word": "fresh",
+  "start": 46.938,
+  "end": 47.228
+ },
+ {
+  "word": "oxygen",
+  "start": 47.268,
+  "end": 47.605
+ },
+ {
+  "word": "in",
+  "start": 47.645,
+  "end": 47.79
+ },
+ {
+  "word": "below.",
+  "start": 47.83,
+  "end": 48.168
+ },
+ {
+  "word": "Smoke",
+  "start": 48.168,
+  "end": 48.405
+ },
+ {
+  "word": "reached",
+  "start": 48.445,
+  "end": 48.76
+ },
+ {
+  "word": "the",
+  "start": 48.8,
+  "end": 48.958
+ },
+ {
+  "word": "descending",
+  "start": 48.998,
+  "end": 49.432
+ },
+ {
+  "word": "train",
+  "start": 49.472,
+  "end": 49.709
+ },
+ {
+  "word": "and",
+  "start": 49.749,
+  "end": 49.907
+ },
+ {
+  "word": "summit",
+  "start": 49.947,
+  "end": 50.223
+ },
+ {
+  "word": "station.",
+  "start": 50.263,
+  "end": 50.618
+ },
+ {
+  "word": "In",
+  "start": 50.618,
+  "end": 50.747
+ },
+ {
+  "word": "all,",
+  "start": 50.787,
+  "end": 51.001
+ },
+ {
+  "word": "one",
+  "start": 51.041,
+  "end": 51.213
+ },
+ {
+  "word": "hundred",
+  "start": 51.253,
+  "end": 51.596
+ },
+ {
+  "word": "and",
+  "start": 51.636,
+  "end": 51.808
+ },
+ {
+  "word": "fifty-five",
+  "start": 51.848,
+  "end": 52.319
+ },
+ {
+  "word": "people",
+  "start": 52.359,
+  "end": 52.66
+ },
+ {
+  "word": "died.",
+  "start": 52.7,
+  "end": 52.957
+ },
+ {
+  "word": "There",
+  "start": 52.957,
+  "end": 53.188
+ },
+ {
+  "word": "were",
+  "start": 53.228,
+  "end": 53.42
+ },
+ {
+  "word": "no",
+  "start": 53.46,
+  "end": 53.575
+ },
+ {
+  "word": "smoke",
+  "start": 53.615,
+  "end": 53.846
+ },
+ {
+  "word": "detectors",
+  "start": 53.886,
+  "end": 54.27
+ },
+ {
+  "word": "or",
+  "start": 54.31,
+  "end": 54.425
+ },
+ {
+  "word": "intercom,",
+  "start": 54.465,
+  "end": 54.85
+ },
+ {
+  "word": "and",
+  "start": 54.89,
+  "end": 55.044
+ },
+ {
+  "word": "extinguishers",
+  "start": 55.084,
+  "end": 55.622
+ },
+ {
+  "word": "were",
+  "start": 55.662,
+  "end": 55.854
+ },
+ {
+  "word": "sealed",
+  "start": 55.894,
+  "end": 56.163
+ },
+ {
+  "word": "beyond",
+  "start": 56.203,
+  "end": 56.472
+ },
+ {
+  "word": "passengers'",
+  "start": 56.512,
+  "end": 56.973
+ },
+ {
+  "word": "reach.",
+  "start": 57.013,
+  "end": 57.282
+ },
+ {
+  "word": "The",
+  "start": 57.282,
+  "end": 57.548
+ },
+ {
+  "word": "funicular",
+  "start": 57.588,
+  "end": 58.253
+ },
+ {
+  "word": "never",
+  "start": 58.293,
+  "end": 58.692
+ },
+ {
+  "word": "reopened.",
+  "start": 58.732,
+  "end": 59.397
+ },
+ {
+  "word": "A",
+  "start": 59.397,
+  "end": 59.482
+ },
+ {
+  "word": "gondola",
+  "start": 59.522,
+  "end": 59.863
+ },
+ {
+  "word": "replaced",
+  "start": 59.903,
+  "end": 60.286
+ },
+ {
+  "word": "it,",
+  "start": 60.326,
+  "end": 60.496
+ },
+ {
+  "word": "and",
+  "start": 60.536,
+  "end": 60.706
+ },
+ {
+  "word": "the",
+  "start": 60.746,
+  "end": 60.916
+ },
+ {
+  "word": "tunnel",
+  "start": 60.956,
+  "end": 61.254
+ },
+ {
+  "word": "entrance",
+  "start": 61.294,
+  "end": 61.677
+ },
+ {
+  "word": "was",
+  "start": 61.717,
+  "end": 61.887
+ },
+ {
+  "word": "sealed.",
+  "start": 61.927,
+  "end": 62.267
+ },
+ {
+  "word": "At",
+  "start": 62.267,
+  "end": 62.397
+ },
+ {
+  "word": "the",
+  "start": 62.437,
+  "end": 62.61
+ },
+ {
+  "word": "valley",
+  "start": 62.65,
+  "end": 62.953
+ },
+ {
+  "word": "station,",
+  "start": 62.993,
+  "end": 63.382
+ },
+ {
+  "word": "a",
+  "start": 63.422,
+  "end": 63.508
+ },
+ {
+  "word": "memorial",
+  "start": 63.548,
+  "end": 63.937
+ },
+ {
+  "word": "holds",
+  "start": 63.977,
+  "end": 64.236
+ },
+ {
+  "word": "one",
+  "start": 64.276,
+  "end": 64.449
+ },
+ {
+  "word": "hundred",
+  "start": 64.489,
+  "end": 64.835
+ },
+ {
+  "word": "and",
+  "start": 64.875,
+  "end": 65.048
+ },
+ {
+  "word": "fifty-five",
+  "start": 65.088,
+  "end": 65.563
+ },
+ {
+  "word": "glass",
+  "start": 65.603,
+  "end": 65.863
+ },
+ {
+  "word": "columns,",
+  "start": 65.903,
+  "end": 66.292
+ },
+ {
+  "word": "one",
+  "start": 66.332,
+  "end": 66.505
+ },
+ {
+  "word": "for",
+  "start": 66.545,
+  "end": 66.718
+ },
+ {
+  "word": "every",
+  "start": 66.758,
+  "end": 67.017
+ },
+ {
+  "word": "life",
+  "start": 67.057,
+  "end": 67.273
+ },
+ {
+  "word": "lost.",
+  "start": 67.313,
+  "end": 67.572
+ }
+]

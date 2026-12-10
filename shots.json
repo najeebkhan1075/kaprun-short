@@ -1,0 +1,15 @@
+{
+ "duration_s": 67.572,
+ "flash": [152, 156],
+ "fps": 30,
+ "note": "1 hook train into portal, 2 boarding station flag, 3 line incline glacier, 4 stopped tunnel smoke, 5 heater mist investigators, 6 home heater altered, 7 brakes doors power cut, 8 escape down below smoke, 9 smoke upward empty tunnel, 10 stove flue analogy, 11 candles mourners 155 died, 12 no detectors sealed extinguisher, 13 gondola sealed entrance golden, 14 memorial 155 glass columns golden",
+ "shots": [
+  {"id": 1, "a": 0, "b": 152}, {"id": 2, "a": 152, "b": 359},
+  {"id": 3, "a": 359, "b": 461}, {"id": 4, "a": 461, "b": 606},
+  {"id": 5, "a": 606, "b": 766}, {"id": 6, "a": 766, "b": 880},
+  {"id": 7, "a": 880, "b": 1027}, {"id": 8, "a": 1027, "b": 1158},
+  {"id": 9, "a": 1158, "b": 1298}, {"id": 10, "a": 1298, "b": 1445},
+  {"id": 11, "a": 1445, "b": 1589}, {"id": 12, "a": 1589, "b": 1718},
+  {"id": 13, "a": 1718, "b": 1868}, {"id": 14, "a": 1868, "b": 2027}
+ ]
+}

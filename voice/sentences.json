@@ -1,0 +1,126 @@
+{
+ "full_duration": 67.572333,
+ "sentence_sum_raw": 71.544584,
+ "scale": 0.9444786624239788,
+ "sentences": [
+  {
+   "sentence": "In two thousand, a ski train entered an Austrian tunnel, and only twelve aboard escaped alive.",
+   "start": 0.0,
+   "end": 5.081,
+   "duration": 5.081,
+   "words": 16
+  },
+  {
+   "sentence": "On the eleventh of November, one hundred and sixty-one passengers and a conductor rode Kaprun's glacier funicular toward the Kitzsteinhorn.",
+   "start": 5.081,
+   "end": 11.981,
+   "duration": 6.9,
+   "words": 20
+  },
+  {
+   "sentence": "The line ran almost four kilometres, over three inside a steep tunnel.",
+   "start": 11.981,
+   "end": 15.383,
+   "duration": 3.402,
+   "words": 12
+  },
+  {
+   "sentence": "Eight minutes after leaving, six hundred metres into it, the train stopped, smoke rising from the rear cab.",
+   "start": 15.383,
+   "end": 20.212,
+   "duration": 4.829,
+   "words": 18
+  },
+  {
+   "sentence": "Investigators found leaking hydraulic oil, sprayed as mist, drawn into a faulty fan heater and ignited.",
+   "start": 20.212,
+   "end": 25.545,
+   "duration": 5.333,
+   "words": 16
+  },
+  {
+   "sentence": "That heater was made for a home, not a moving vehicle, and had been altered to fit.",
+   "start": 25.545,
+   "end": 29.339,
+   "duration": 3.794,
+   "words": 17
+  },
+  {
+   "sentence": "Lost pressure applied the brakes and disabled the doors.",
+   "start": 29.339,
+   "end": 32.237,
+   "duration": 2.898,
+   "words": 9
+  },
+  {
+   "sentence": "Fire cut power and contact.",
+   "start": 32.237,
+   "end": 34.24,
+   "duration": 2.003,
+   "words": 5
+  },
+  {
+   "sentence": "Luckily, twelve people broke a rear window and followed a volunteer firefighter down, below the smoke.",
+   "start": 34.24,
+   "end": 38.593,
+   "duration": 4.353,
+   "words": 16
+  },
+  {
+   "sentence": "Unluckily, many others fled upward, where instinct pointed, but heat and smoke rushed that way too.",
+   "start": 38.593,
+   "end": 43.283,
+   "duration": 4.689,
+   "words": 16
+  },
+  {
+   "sentence": "Think of the steep tunnel as a stove flue: hot air rose, drawing fresh oxygen in below.",
+   "start": 43.283,
+   "end": 48.168,
+   "duration": 4.885,
+   "words": 17
+  },
+  {
+   "sentence": "Smoke reached the descending train and summit station.",
+   "start": 48.168,
+   "end": 50.618,
+   "duration": 2.451,
+   "words": 8
+  },
+  {
+   "sentence": "In all, one hundred and fifty-five people died.",
+   "start": 50.618,
+   "end": 52.957,
+   "duration": 2.339,
+   "words": 8
+  },
+  {
+   "sentence": "There were no smoke detectors or intercom, and extinguishers were sealed beyond passengers' reach.",
+   "start": 52.957,
+   "end": 57.282,
+   "duration": 4.325,
+   "words": 14
+  },
+  {
+   "sentence": "The funicular never reopened.",
+   "start": 57.282,
+   "end": 59.397,
+   "duration": 2.115,
+   "words": 4
+  },
+  {
+   "sentence": "A gondola replaced it, and the tunnel entrance was sealed.",
+   "start": 59.397,
+   "end": 62.267,
+   "duration": 2.87,
+   "words": 10
+  },
+  {
+   "sentence": "At the valley station, a memorial holds one hundred and fifty-five glass columns, one for every life lost.",
+   "start": 62.267,
+   "end": 67.572,
+   "duration": 5.305,
+   "words": 18
+  }
+ ]
+}
